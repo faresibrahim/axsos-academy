@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exam Page</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <script src="script.js"></script>
+</head>
+
+<body>
+    <div class="top-nav">
+
+        <div class="section1">
+            <i class="fa fa-car" style="font-size:36px;"></i>
+            <div class="title">
+                <h1>AL-AMeer</h1>
+                <p>We care about your <span id="car">car</span></p>
+            </div>
+        </div>
+        <nav class="nav-items">
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">My Profile</a></li>
+                <li><a href="#">Find Connections</a></li>
+            </ul>
+        </nav>
+        <button class="login-btn">Sign In</button>
+    </div>
+    <div class="slide">
+        <div class="first-slide">
+            <h2>Best car services in town</h2>
+            <button id="show-more-btn" onclick=changeText()>Show
+                More</button>
+        </div>
+        <div class=" second-slide">
+            <img id="imgClickAndChange" src="./WebFund/WebFund/ExteriorWashing.png" onclick="changeImage()">
+        </div>
+    </div>
+
+    <section class="services">
+        <h3>Our Services</h3>
+        <div class="container">
+            <div class="service-card-plus-appointments">
+                <div class="service-card">
+                    <img src="./WebFund/WebFund/ExteriorWashing.png" alt="X">
+                    <div class="service-card-description">
+                        <p>Exterior Washing</p>
+                        <button id="book-now-btn" onclick="decreaseAppointment()">Book Now</button>
+                    </div>
+                </div>
+                <label><span id="appointment-num">3</span> Appointments Available</label>
+            </div>
+            <div class="service-card-plus-appointments">
+                <div class="service-card">
+                    <img src="C:\Users\Fares\OneDrive\Desktop\Axsos\WebFund\WebFund\SeatsWashing.png" alt="X">
+                    <div class="service-card-description">
+                        <p>Seats Washing</p>
+                        <button id="book-now-btn">Book Now</button>
+                    </div>
+                </div>
+                <label>3 Appointments Available</label>
+            </div>
+            <div class="service-card-plus-appointments">
+                <div class="service-card">
+                    <img src="C:\Users\Fares\OneDrive\Desktop\Axsos\WebFund\WebFund\OilChanging.png" alt="X">
+                    <div class="service-card-description">
+                        <p>Oil Changing</p>
+                        <button id="book-now-btn">Book Now</button>
+                    </div>
+                </div>
+                <label>3 Appointments Available</label>
+            </div>
+            <div class="service-card-plus-appointments">
+                <div class="service-card">
+                    <img src="C:\Users\Fares\OneDrive\Desktop\Axsos\WebFund\WebFund\VacuumCleaning.png" alt="X">
+                    <div class="service-card-description">
+                        <p>Vacuum Cleaning</p>
+                        <button id="book-now-btn">Book Now</button>
+                    </div>
+                </div>
+                <label>3 Appointments Available</label>
+            </div>
+            <div class="service-card-plus-appointments">
+                <div class="service-card">
+                    <img src="C:\Users\Fares\OneDrive\Desktop\Axsos\WebFund\WebFund\InteriorWashing.png" alt="X">
+                    <div class="service-card-description">
+                        <p>Interior Washing</p>
+                        <button id="book-now-btn">Book Now</button>
+                    </div>
+                </div>
+                <label>3 Appointments Available</label>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h3>4 Images</h3>
+        <div class="test-images">
+            <image src="./WebFund/WebFund/BrakeReparing .png" alt="X"></image>
+            <image src="./WebFund/WebFund/InteriorWashing.png" alt="X"></image>
+            <image src="./WebFund/WebFund/SeatsWashing.png" alt="X"></image>
+            <image src="./WebFund/WebFund/VacuumCleaning.png" alt="X"></image>
+        </div>
+    </section>
+
+
+    <section class="clients">
+        <h3>What Our Clients Say</h3>
+        <div class="clients-container">
+            <div class="img-container">
+                <img id="client-img" src="#" alt="X">
+            </div>
+            <div class="client-card-description">
+                <p>My experience at the car wash was disappointing. the cleaning was superficial, and some spots
+                    remained on the car even after the wash. The staff were not friendly and seemed uninterested in
+                    providing good service. Additionally, the prices were high compared to the quality of service I
+                    received, I don't think I'll be coming back or recommending this car wash to others. </p>
+
+                <button id="read-more-btn" onclick="changeTextAndImage()">Read More</button>
+            </div>
+        </div>
+    </section>
+
+</body>
+
+</html>

@@ -1,0 +1,191 @@
+div {
+  outline: none;
+  border: none;
+}
+
+
+body {
+  margin: 64px;
+}
+
+h1 {
+  margin: 0;
+  font-size: 24px;
+}
+
+
+.section1 {
+  display: flex;
+  justify-content: space-evenly;
+  gap: 16px;
+  align-items: center;
+}
+
+.top-nav {
+  display: flex;
+  border: 2px solid black;
+  padding: 4px 16px;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#car {
+  color: slateblue;
+}
+
+.nav-items ul {
+  display: flex;
+  justify-content: space-evenly;
+  gap: 40px;
+  font-size: 24px;
+}
+
+li,
+a {
+  text-decoration: none;
+  list-style-type: none;
+
+}
+
+.login-btn,
+#show-more-btn,
+#book-now-btn {
+  padding: 8px 24px;
+  background-color: slateblue;
+  box-shadow: 2px 2px black;
+  color: white;
+}
+
+#read-more-btn {
+  padding: 8px 24px;
+  background-color: slateblue;
+  box-shadow: 2px 2px black;
+  color: white;
+  align-self: flex-end;
+}
+
+.slide {
+  border: 2px solid black;
+  margin-top: 32px;
+  display: flex;
+  justify-content: space-between;
+
+  height: 300px;
+}
+
+.first-slide {
+  padding: 16px;
+  width: 50%;
+  border: 2px solid black;
+  background-color: lightblue;
+}
+
+.first-slide h2 {
+  font-size: 48px;
+}
+
+.second-slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.service-card {
+  display: flex;
+  justify-content: space-between;
+  border: 2px solid grey;
+}
+
+#imgClickAndChange {
+
+  width: 100%;
+  height: 100%;
+  border: 2px solid black;
+}
+
+.services h3 {
+  font-size: 48px;
+}
+
+.service-card-description {
+  width: 50%;
+}
+
+.service-card-plus-appointments {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  border: none;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: auto auto auto;
+  gap: 32px;
+  padding: 10px;
+
+}
+
+.container div {
+  background-color: white;
+
+  padding: 10px;
+  font-size: 30px;
+  text-align: center;
+}
+
+
+
+.clients-container {
+  padding: 16px;
+  display: flex;
+  justify-content: space-between;
+  gap: 32px;
+  border: 2px solid black;
+  background-color: lightblue;
+
+}
+
+.img-container {
+  flex: 1;
+
+}
+
+#client-img {
+  width: 100%;
+  height: 100%;
+  border: 2px solid black;
+}
+
+.services img {
+  width: 100px;
+  height: 100px;
+
+}
+
+.client-card-description {
+  flex: 2;
+
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 16px;
+}
+
+.clients-container img {
+  width: 100px;
+  height: 100px;
+  border: 2px solid black;
+}
+
+.clients h3 {
+  font-size: 48px;
+}
+
+
+.test-images {
+  display: flex;
+  justify-content: space-between;
+  padding: 16px;
+  border: 2px solid black;
+}
