@@ -64,7 +64,7 @@
 # def printInfo(some_dict):
 #   n=len(some_dict)
 #   for key, value in some_dict.items():
-#     print(len(some_dict[key]), key)
+#     print(len(some_dict[key]), key.upper())
 #     for x in some_dict[key]:
 #       print(x)
 
