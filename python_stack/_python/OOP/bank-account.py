@@ -1,6 +1,5 @@
 class BankAccount:
-  rate=0
-  account_balance=0
+  
   def __init__(self, int_rate, balance):
     self.rate=int_rate
     self.account_balance=balance

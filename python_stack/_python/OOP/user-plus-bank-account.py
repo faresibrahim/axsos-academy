@@ -1,6 +1,5 @@
 class BankAccount:
-  rate=0
-  account_balance=0
+  
   def __init__(self, int_rate, balance):
     self.rate=int_rate
     self.account_balance=balance
@@ -41,6 +40,7 @@ class User:
 def transfer_money(user1, user2, amount):
     user1.bank_account.withdraw(amount)
     user2.bank_account.deposit(amount)
+
 
 instance1 = User('fares', 'fares.a.ibrahim@gmail.com')
 instance2 = User('elias', 'elias.ibrahim@gmail.com')

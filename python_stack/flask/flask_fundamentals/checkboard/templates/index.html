@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>Checkboard</title>
+    <link rel="stylesheet" href="/static/css/style.css" />
+  </head>
+
+  <body>
+    <h1>Checkboard</h1>
+    <section id="checkboard">
+      {% if num is defined %} {% set num = num // 2 %} {% else %} {% set num = 4
+      %} {% endif %} {% for i in range(num|default(4))%}
+      <div class="row">
+        <div class="red-box"></div>
+        <div class="black-box"></div>
+        <div class="red-box"></div>
+        <div class="black-box"></div>
+        <div class="red-box"></div>
+        <div class="black-box"></div>
+        <div class="red-box"></div>
+        <div class="black-box"></div>
+      </div>
+      <div class="row">
+        <div class="black-box"></div>
+        <div class="red-box"></div>
+        <div class="black-box"></div>
+        <div class="red-box"></div>
+        <div class="black-box"></div>
+        <div class="red-box"></div>
+        <div class="black-box"></div>
+        <div class="red-box"></div>
+      </div>
+      {% endfor %}
+    </section>
+  </body>
+</html>
