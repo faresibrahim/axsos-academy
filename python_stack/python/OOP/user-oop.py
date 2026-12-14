@@ -19,6 +19,8 @@ def transfer_money(user1, user2, amount):
     user1.account_balance -= amount
     user2.account_balance += amount
 
+    
+
 instance1 = User('fares', 'fares.a.ibrahim@gmail.com')
 instance2 = User('elias', 'elias.ibrahim@gmail.com')
 instance3 = User('mayra', 'mayra.handal@gmail.com')
