@@ -1,0 +1,23 @@
+body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 50vh;
+}
+
+#box-container {
+  display: flex;
+  justify-content: space-between;
+  width: 75%;
+
+  flex-wrap: wrap;
+}
+
+.box {
+  width: 240px;
+  height: 240px;
+  background-color: blue;
+  border: 2px solid black;
+  margin-top: 32px;
+}
