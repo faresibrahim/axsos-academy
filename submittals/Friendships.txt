@@ -1,0 +1,58 @@
+CREATE TABLE users (
+id INT AUTO_INCREMENT PRIMARY KEY,
+first_name VARCHAR(45) NOT NULL,
+last_name VARCHAR(45) NOT NULL,
+created_at TIMESTAMP DEFAULT CURRENT TIMESTAMP,
+updated_at TIMESTAMP DEFAULT CURRENT TIMESTAMP
+);
+
+CREATE TABLE friendships(
+id INT AUTO_INCREMENT PRIMARY KEY,
+user_id INT NOT NULL,
+friend_id INT NOT NULL,
+created_at TIMESTAMP DEFAULT CURRENT TIMESTAMP,
+updated_at TIMESTAMP DEFAULT CURRENT TIMESTAMP,
+);
+
+INSERT INTO friendships (user_id, friend_id)
+VALUES (1, 2), (1,4), (1,6)
+
+INSERT INTO friendships (user_id, friend_id)
+VALUES (2, 1), (2,3), (2,5)
+
+INSERT INTO friendships (user_id, friend_id)
+VALUES (3, 2), (3,5)
+
+INSERT INTO friendships (user_id, friend_id)
+VALUES (4, 3)
+
+INSERT INTO friendships (user_id, friend_id)
+VALUES (5, 1), (5,6)
+
+INSERT INTO friendships (user_id, friend_id)
+VALUES (6, 2), (6,3)
+
+
+-- return all users who are friends with the first user
+
+SELECT user2.first_name, user2.last_name
+FROM users AS u
+JOIN friendships AS fs
+    ON u.id = fs.friend_id
+LEFT JOIN users AS user2
+    ON user2.id = fs.user_id
+WHERE u.id = 1;
+
+
+--return the count of all friendships
+SELECT COUNT(*) AS total
+FROM friendships;
+
+-- find out who has the most friends
+
+SELECT first_name, COUNT(*) totalFriends 
+FROM users AS u
+JOIN friendships AS fs
+    ON u.id = fs.friend_id
+GROUP BY u.first_name
+ORDER BY totalFriends DESC;

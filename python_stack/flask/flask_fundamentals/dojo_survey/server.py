@@ -8,12 +8,12 @@ def survey():
 
 @app.route('/info', methods=['POST'])
 def info():
-  name=request.form['name']
+  fullName=request.form['fullName']
   location=request.form['location']
   language=request.form['language']
   comment=request.form['comment']
 
-  return render_template("info.html", name=name, location=location, language=language, comment=comment)
+  return render_template("info.html", fullName=fullName, location=location, language=language, comment=comment)
 
 
 

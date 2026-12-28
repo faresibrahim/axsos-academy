@@ -1,0 +1,22 @@
+CREATE DATABASE IF NOT EXISTS axsos_academy;
+
+USE axsos_academy;
+
+CREATE TABLE students (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    name VARCHAR(100),
+    age INT
+);
+
+INSERT INTO students (name, age)
+VALUES ('Ahmad', 22);
+
+SELECT * FROM students;
+
+UPDATE students
+SET age = 23
+WHERE id = 1;
+
+
+DELETE FROM students
+WHERE id = 1;
